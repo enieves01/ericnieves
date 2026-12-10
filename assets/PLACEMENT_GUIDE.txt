@@ -1,0 +1,18 @@
+EN COACHING — WEBSITE PHOTO PLACEMENT
+Upload the WebP files into the existing GitHub assets folder. Keep filenames unchanged.
+The current hero and About portrait are retained; no website changes are made by this package.
+The studio-tour image is a custom cover, not a frame extracted from Instagram.
+Assess uses an assisted single-leg squat; keep the full body visible (object-fit: contain or a portrait-friendly layout).
+Coaching paperwork is selectively blurred to reduce disclosure; verify that no client information remains before publishing.
+
+FILE | SOURCE | PLACEMENT
+studio-in-person.webp | IMG_9082.jpeg | In-person training
+studio-tour.webp | IMG_9083.jpeg | Welcome to the gym — Instagram tile
+coaching-materials.webp | IMG_9117.jpeg | Online coaching
+movement-assess.webp | IMG_9121.jpeg | How it works — Assess
+workout-plan.webp | IMG_9088.jpeg | How it works — Plan
+equipment-coach.webp | IMG_9096.jpeg | How it works — Coach
+strength-plates.webp | IMG_9102.jpeg | Strength component
+mobility-bands.webp | IMG_9113.jpeg | Home mobility component
+equipment-detail.webp | IMG_9112.jpeg | Decorative / supplemental
+studio-lighting.webp | IMG_9085.jpeg | Optional studio banner
