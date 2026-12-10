@@ -716,7 +716,7 @@
 .process-photo--plan img { object-position: center 58%; }
 .process-photo--coach img { object-position: center 42%; }
 .social-tile--gym::before {
-  background: url('assets/studio-tour.webp') center / cover no-repeat;
+  background: url('assets/ChatGPT%20Image%20Dec%2010%2C%202026%2C%2012_04_25%20PM-1.png') center / cover no-repeat;
 }
 .social-tile--gym .social-tile-inner {
   background: linear-gradient(180deg, transparent 15%, rgba(10,10,11,.88));
